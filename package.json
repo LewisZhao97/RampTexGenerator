@@ -1,0 +1,21 @@
+{
+    "name": "com.lewiszhao.ramptexgenerator",
+    "version": "0.1.0",
+    "displayName": "Ramp Texture Generator",
+    "description": "A unity plugin that generates ramp texture with few settings.",
+    "keywords": [
+        "ramp"
+    ],
+    "author": {
+        "name": "Lewis Zhao",
+        "email": "lewisphotograph@gmail.com",
+        "url": "https://github.com/LewisZhao97/RampTexGenerator"
+    },
+    "unity": "6000.0",
+    "documentationUrl": "https://github.com/LewisZhao97/RampTexGenerator",
+    "licensesUrl": "https://github.com/LewisZhao97/RampTexGenerator/blob/main/LICENSE",
+    "dependencies": {
+        "com.unity.collections": "2.1.0",
+        "com.unity.mathematics": "1.2.0"
+    }
+}
