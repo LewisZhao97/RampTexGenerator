@@ -3,7 +3,7 @@ using System.IO;
 using UnityEditor;
 using UnityEngine;
 
-namespace Lewiszhao.Unitytools.Editor
+namespace LewisZhao.RampTextureGenerator
 {
     /// <summary>
     /// Ramp map creation tool for Unity Editor.

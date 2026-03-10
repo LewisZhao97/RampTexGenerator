@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace Lewiszhao.Unitytools.Editor
+namespace LewisZhao.RampTextureGenerator
 {
     /// <summary>
     /// Serialized configuration asset for ramp map generation.
